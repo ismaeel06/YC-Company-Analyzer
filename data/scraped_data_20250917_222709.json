@@ -1,0 +1,179 @@
+[
+  {
+    "yc_url": "https://www.ycombinator.com/companies/vibeflow",
+    "scrape_timestamp": 594924.5534297,
+    "company_name": "VibeFlow",
+    "tagline": "Prev. Software Engineer @ Esri (world's leading developer of geographic information systems (GIS) software - I led the design and development of a new visual programming tool for 3D procedural modelling, thought to make procedural creation accessible to people without coding experience).",
+    "detailed_description": "We are Lovable, but better because the backends we generate actually work and are easy to debug and evolve. We're Alessia and Elia, Computer Science and Data Science graduates from Stanford and ETH Z\u00fcrich. We've spent years as full-stack engineers building no-code tools that empower non-technical users to create complex systems. Now we're using that experience to help anyone become a full-stack developer through AI. Prompt-to-app tools like Lovable are incredible at generating beautiful frontends, but they completely fall apart when you need real business logic, integrations, or debugging capabilities. Here's what every developer using these tools faces: Black box backends: you can't see or understand what the AI actually built for your server-side logic. Debugging nightmare: when something breaks, you're stuck re-prompting the LLM and hoping it magically fixes the issue. Integration hell: you're forced to manually stitch together Lovable + n8n + Supabase + other tools, creating fragile workflows that break easily and are painful to maintain. This affects thousands of developers who want to build real applications but get stuck when they move beyond simple prototypes. Visual Backend Editor: See and edit your app's backend logic like you'd design a UI in Figma. You can edit visually or continue using prompts. Transparent AI Generation: Unlike other tools, you can see and understand what the AI built, making debugging straightforward. Powerful Integrations: Built-in database and prewired service connections, no external tools required. All-in-One Platform: Build, debug, deploy, and maintain everything in one cohesive environment. We saw builders doing hacky workarounds, connecting n8n and Supabase to power Lovable frontends, creating Frankenstein apps where they didn't even own half the pieces. People were desperate for backend control but stuck with fragmented solutions. Join our Discord: https://discord.com/invite/Ctm2A2uEaq.",
+    "links": {
+      "website": "https://app.vibeflow.ai",
+      "twitter": "https://x.com/alessiapacca",
+      "linkedin": "https://www.linkedin.com/in/alepacca"
+    },
+    "yc_batch": "Summer 2025",
+    "categories": [
+      "ai",
+      "b2b",
+      "consumer",
+      "developer-tools"
+    ],
+    "location": "San Francisco, CA"
+  },
+  {
+    "yc_url": "https://www.ycombinator.com/companies/adentris",
+    "scrape_timestamp": 594928.7093576,
+    "company_name": "Adentris",
+    "tagline": "Previously, I led ElectroNeek (W20) as CEO, scaling it to ~$5M ARR. Built a global B2B distribution and partnership network across 30+ countries (North & South America, Europe, Asia), and disrupted the RPA market with a novel GTM playbook.Sergey Yudovskiy Founder / CPO2x YC Founder. Building Adentris to bring AI-driven systems into healthcare operations - a personal mission inspired by the legacy of my fully medical family. As a mathematician, I bring a data-driven, systems approach to product development and GTM strategy.",
+    "detailed_description": "Previously led AI at ManyChat ($140M+ ARR), founded Skipp (scaled to $7M ARR, raised $2.8M), and built Lingualeo (20M+ users).",
+    "links": {
+      "website": "https://www.youtube.com",
+      "linkedin": "https://linkedin.com/in/dmitrykarpov",
+      "twitter": "https://twitter.com/SergeyYudovskiy"
+    },
+    "yc_batch": "Spring 2025",
+    "categories": [
+      "health-tech",
+      "compliance",
+      "b2b",
+      "ai",
+      "enterprise-software"
+    ],
+    "location": "San Francisco, CA"
+  },
+  {
+    "yc_url": "https://www.ycombinator.com/companies/interfere",
+    "scrape_timestamp": 594926.5189306,
+    "company_name": "Interfere",
+    "tagline": "Previously at Delphi, Tabs, and Structure, alongside being trained as a commercial airline pilot in Europe.Luke Shiels Founder & CEOFounder of Interfere (YC S25) \u2014 we\u2019re building the self-healing layer of the internet: software that diagnoses and automatically fixes UX issues before humans even notice.",
+    "links": {
+      "twitter": "https://x.com/lukeshiels_",
+      "linkedin": "https://linkedin.com/in/shiels",
+      "github": "https://github.com/interfere-inc"
+    },
+    "yc_batch": "Summer 2025",
+    "categories": [
+      "design",
+      "artificial-intelligence",
+      "developer-tools"
+    ],
+    "location": "San Francisco, CA",
+    "detailed_description": "Previously at Delphi, Tabs, and Structure, alongside being trained as a commercial airline pilot in Europe.Luke Shiels Founder & CEOFounder of Interfere (YC S25) \u2014 we\u2019re building the self-healing layer of the internet: software that diagnoses and automatically fixes UX issues before humans even notice."
+  },
+  {
+    "yc_url": "https://www.ycombinator.com/companies/keystone",
+    "scrape_timestamp": 594925.0984642,
+    "company_name": "Keystone",
+    "links": {
+      "twitter": "https://x.com/thepablohansen",
+      "linkedin": "https://linkedin.com/in/pablo-hansen"
+    },
+    "yc_batch": "Summer 2025",
+    "categories": [
+      "saas",
+      "artificial-intelligence",
+      "developer-tools",
+      "b2b"
+    ],
+    "location": "San Francisco, CA"
+  },
+  {
+    "yc_url": "https://www.ycombinator.com/companies/propolis",
+    "scrape_timestamp": 594925.5016492,
+    "company_name": "Propolis",
+    "tagline": "Ask: Do you know any engineering teams bottlenecked by QA or looking to ship faster? Contact us at marc@propolis.tech.",
+    "detailed_description": "These intensify as companies scale, with some dedicating entire teams to QA or accepting that their users will find the bugs for them. But with Propolis, this is finally changing: https://youtu.",
+    "links": {
+      "linkedin": "https://linkedin.com/in/marc-papazian",
+      "twitter": "https://twitter.com/ycombinator"
+    },
+    "yc_batch": "Spring 2025",
+    "location": "New York, NY"
+  },
+  {
+    "yc_url": "https://www.ycombinator.com/companies/lucid",
+    "scrape_timestamp": 594925.1561546,
+    "company_name": "Lucid",
+    "tagline": "We train video models that simulate hyper-realistic environments with immersive control, replacing hard-coded game or physics engines with dynamic neural networks.",
+    "detailed_description": "GTA V took 3 years, 1,000 employees, and $100M+ to build\u2014AAA game budgets are skyrocketing and they\u2019re not getting any better. Despite the price tag, these games are inherently static, with predefined environments, objects, and interactions. Players can\u2019t truly shape the world\u2014every door, street, and event is pre-scripted. Meanwhile, robotics faces its own bottleneck\u2014AI models trained in simulators (MuJoCo, Isaac Sim, Gazebo) fail to generalize to the real world (Sim2Real gap) because today\u2019s simulations are hand-coded approximations of physics rather than learned from real-world data. Our Solution: Generative World Models. Every frame is generated in real-time, conditioned on player actions. Trained on video, not game scripts\u2014our models learn the rules of physics directly from pixels rather than hardcoded logic. Infinite, dynamic game worlds\u2014players can generate and explore entirely new environments just from a text prompt or sample concept art. A Neural Minecraft Simulator. We trained a neural network to simulate Minecraft end-to-end\u2014every pixel is generated in real-time, learned from 200 hours of gameplay. Runs at 20+ FPS on an NVIDIA 4090\u20145\u00d7 faster than existing world models (Decart\u2019s Oasis <4 FPS). Aggressive latent compression\u2014we utilize a VAE with 128x spatial compression allowing us to vastly reduce the amount of tokens needed to represent a single frame. What\u2019s Next? Training on the Real World. We\u2019re now training our models on real-world video data to build a general-purpose universe simulator for: Gaming: The last game engine humanity ever needs\u2014generating unique environments dynamically from simple text or multimodal prompts. Robotics: Simulations that actually match reality\u2014training embodied AI models in diverse, realistic environments. A fully differentiable, learned simulation framework for reinforcement learning. Want to learn more? Are you working on AI/robotics and need high-fidelity simulations? We\u2019re selecting early partners to fine-tune LoRAs on domain-specific data.",
+    "links": {
+      "website": "https://lucidsim.co",
+      "twitter": "https://x.com/AlbyHojel",
+      "linkedin": "https://linkedin.com/in/albertohojel"
+    },
+    "yc_batch": "Winter 2025",
+    "location": "San Francisco, CA"
+  },
+  {
+    "yc_url": "https://www.ycombinator.com/companies/minerva",
+    "scrape_timestamp": 594930.126499,
+    "company_name": "Minerva",
+    "tagline": "Seamless data capture: Instantly syncs with Email, WhatsApp, Stripe, Shopify, Drive and any platform where money moves.",
+    "detailed_description": "Seamless data capture: Instantly syncs with Email, WhatsApp, Stripe, Shopify, Drive and any platform where money moves. Zero manual work: From transaction categorization through bookkeeping and reconciliation to tax-ready reports and filings. Smart tax guidance: Real-time insights and personalized strategies to minimize liabilities and boost cash flow.",
+    "links": {
+      "website": "https://tryminerva.ai",
+      "linkedin": "https://www.linkedin.com/in/zhudanmeng/",
+      "twitter": "https://twitter.com/ycombinator"
+    },
+    "yc_batch": "Spring 2025",
+    "location": "Remote"
+  },
+  {
+    "yc_url": "https://www.ycombinator.com/companies/pickle-2",
+    "scrape_timestamp": 594927.1824284,
+    "company_name": "Pickle",
+    "tagline": "Previously built consumer apps and hit #1 in App Store (Category: Social)Emmett Kim FounderCo-founder at Pickle, specializing in product.",
+    "detailed_description": "Daniel Park - a medical school dropout who built a $2M/year e-commerce business at age 22 while still in medical school. Emmett Kim - a CS dropout and a super-generalist in product, design, and engineering, who is also the star of our viral demo. Sam Yu - our CTO; a summa cum laude CS & EE dropout who built a self\u2011driving AI model at just 21, is a believer in reinforcement learning, and met Emmett in high school. Sanio Jung - a former medical doctor and self-taught engineer who developed an AI model for detecting wrist fractures and met Daniel in college. Chris Kang - a CS dropout and social media expert who created and managed an account that achieved over 100 million views.",
+    "links": {
+      "twitter": "https://x.com/leinadpark",
+      "linkedin": "https://www.linkedin.com/in/danielpkl",
+      "github": "https://github.com/dev-pickle/glass"
+    },
+    "yc_batch": "Winter 2025",
+    "categories": [
+      "remote-work",
+      "artificial-intelligence",
+      "video",
+      "consumer"
+    ],
+    "location": "San Francisco, CA"
+  },
+  {
+    "yc_url": "https://www.ycombinator.com/companies/asteroid",
+    "scrape_timestamp": 594934.2342355,
+    "company_name": "Asteroid",
+    "tagline": "I have a background in AI (Edinburgh University), autonomous agents (Co-founder and CTO of Trident AI), robotics (CTU, NTU, TAU) and space (EUSPA, SpaceKnow).David Mlcoch FounderCo-founder and CEO of Asteroid, a platform to deploy safe and reliable browser AI agents.",
+    "detailed_description": "Traditional automation tools like RPA are too expensive for non-enterprise customers, costing $10,000 per automation. Meanwhile, scaleups especially in high-risk industries like insurance or healthcare lack the resources to maintain Selenium or Playwright scripts, as these frequently break due to UI changes and the automations need to be extremely reliable. Browser agents bridge this gap\u2014offering the flexibility of scripting with the reliability of RPA. With 2025\u2019s computer use models, web automation is now 100x cheaper and more robust, unlocking thousands of new use cases. Highlighted Features. \ud83d\udd39 API-First Automation \u2013 Trigger a browser agent in a web UI or with a single API call\u2014no need for complex scripts or RPA setups. \ud83d\udd39 Human-in-the-Loop \u2013 Automate only where it\u2019s safe, with built-in escalation for manual review when needed. \ud83d\udd39 Intelligent Guardrails \u2013 Set rules like \u201cNever click this button\u201d or \u201cAsk before submitting\u201d to prevent errors. We\u2019re both AI engineers who had to solve the same problem independently. Joe built AI systems that stopped $100M+ in fraud annually. David developed fraud investigation agents for fintechs. After years of building mission-critical automation, we learned that automation only works with intelligent guardrails, human oversight, and continuous learning. **Browser agents need these safeguards even more.**. \u2705 Guardrails \u2013 \"Don\u2019t click on this.\". \u2705 Human oversight \u2013 \"Ping me before you submit.\". \u2705 Continuous learning \u2013 \"The website changed\u2014adapt.\". Instead of just developer tools, we\u2019ve shifted to building browser agents with safety and reliability baked in! Real-World Use Cases. We\u2019re working with customers to automate high-value workflows like: \ud83d\udd39 Insurance Portal Automation \u2013 Retrieve broker quotes across insurer portals\u2014without manual input. \ud83d\udd39 Supply Chain Scheduling \u2013 Log into carrier platforms, retrieve GPS data, and schedule deliveries\u2014seamlessly. \ud83d\udd39 Expense Management \u2013 Pull PDF bills from utility portals for expense tracking\u2014without APIs. \ud83d\udd39Businesses with Heavy Manual Browser Workflows \u2013 Automate large-scale data entry, form submissions, and repetitive portal interactions. \ud83d\udd39Regulated Businesses using Legacy Systems \u2013 Streamline automation for industries like insurance, healthcare and supply chain. \ud83d\udd39AI Agent Startups \u2013 Enable AI agents to reliably interact with legacy portals and automate browser tasks. \ud83d\udd39 Schedule a demo to discuss your use case! \ud83d\udd39Try our default agents and see browser automation in action!",
+    "links": {
+      "twitter": "https://x.com/MlcochDavid",
+      "linkedin": "https://www.linkedin.com/in/davidmlcoch/",
+      "github": "https://github.com/asteroidai"
+    },
+    "yc_batch": "Winter 2025",
+    "categories": [
+      "artificial-intelligence",
+      "automation",
+      "b2b",
+      "robotic-process-automation",
+      "ai"
+    ],
+    "location": "San Francisco, CA"
+  },
+  {
+    "yc_url": "https://www.ycombinator.com/companies/maritime-fusion",
+    "scrape_timestamp": 594938.5104774,
+    "company_name": "Maritime Fusion",
+    "detailed_description": "We are leveraging the most proven approach to fusion energy, the HTS tokamak, but designed specifically for maritime applications. This reactor bridges the gap between achieving breakeven fusion and commercial viability. Our target market, commercial shipping vessels, require 15x less power and lower uptime compared to traditional grid reactors all while matching the cost of alternative bunker fuels\u2014without any emissions. Operating at reduced power densities also alleviates many of the materials hurdles, paving the way for a more robust and reliable technology in the near term. We\u2019re also leveraging the same reactor to meet the Department of Defense\u2019s need for mobile power plants via Ship-to-Shore power. Our team brings over a decade of industry and research experience in plasma physics, nuclear engineering, and electrical engineering with backgrounds at SpaceX, Tesla, Columbia University, and University of Pennsylvania. We first met at SpaceX while conducting radiation tests for Starship electronics, and later worked together at Tesla on Cybertruck and Optimus. How the YC Community Can Help. We\u2019re in process of making inroads to the Department of Defense, Navy, DARPA, and Department of Energy, as well as connections to the commercial shipping industry, if you know anyone we should speak with please reach out! maritimefusion.com.",
+    "links": {
+      "website": "https://maritimefusion.com",
+      "linkedin": "https://www.linkedin.com/in/justin-cohen707",
+      "twitter": "https://x.com/maritimefusion"
+    },
+    "yc_batch": "Winter 2025",
+    "categories": [
+      "energy",
+      "hard-tech",
+      "fusion-energy"
+    ],
+    "location": "San Francisco, CA"
+  }
+]

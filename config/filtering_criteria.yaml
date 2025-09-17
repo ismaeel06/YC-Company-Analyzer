@@ -1,0 +1,29 @@
+# Filtering and Scoring Configuration
+
+# Minimum alignment score to include in filtered results (0-100)
+min_alignment_score: 65
+
+# Scoring weights for different criteria
+scoring_weights:
+  vision_alignment: 0.35      # How well company vision matches ours
+  product_relevance: 0.30     # Product/service relevance to our domain
+  market_overlap: 0.20        # Target market similarity  
+  partnership_potential: 0.15 # Potential for collaboration
+
+# Quality thresholds
+quality_filters:
+  min_description_length: 50  # Minimum characters in company description
+  require_website: true       # Must have website URL
+  exclude_dead_links: true    # Skip companies with broken links
+
+# Output configuration
+output_settings:
+  max_companies: 1000         # Maximum companies to include in final CSV
+  include_reasoning: true     # Include alignment reasoning in output
+  sort_by_score: true        # Sort results by alignment score (highest first)
+  
+# Reporting
+reporting:
+  generate_summary: true      # Create alignment summary report
+  include_category_breakdown: true  # Show breakdown by categories
+  top_recommendations: 20     # Number of top recommendations to highlight

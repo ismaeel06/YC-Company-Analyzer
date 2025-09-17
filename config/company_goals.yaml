@@ -1,0 +1,68 @@
+# Company Goals and Vision Configuration
+
+company_vision: "Automation of Businesses with AI-Powered Solutions"
+
+company_mission: "Analyzing businesses and implementing AI solutions that automate processes, reduce errors, and boost efficiency"
+
+# Target areas of interest
+target_domains:
+  - "Business Process Automation"
+  - "AI-Powered Workflow Optimization" 
+  - "Enterprise AI Solutions"
+  - "Robotic Process Automation (RPA)"
+  - "AI-Driven Analytics and Insights"
+  - "Intelligent Document Processing"
+  - "AI-Enhanced Customer Service"
+  - "Predictive Business Analytics"
+  - "AI Operations (AIOps)"
+  - "Supply Chain Automation"
+
+# Industries we want to focus on
+target_industries:
+  - "B2B Software"
+  - "Enterprise Solutions" 
+  - "Business Intelligence"
+  - "Operations Management"
+  - "Productivity Tools"
+  - "Infrastructure"
+  - "Analytics"
+  - "Finance and Accounting"
+  - "Sales Automation"
+  - "Customer Support"
+
+# Keywords that indicate strong alignment
+positive_keywords:
+  - "automation"
+  - "AI agent"
+  - "workflow"
+  - "process optimization"
+  - "business intelligence"
+  - "operational efficiency"
+  - "enterprise AI"
+  - "automated"
+  - "intelligent"
+  - "streamline"
+  - "efficiency"
+  - "productivity"
+
+# Categories/keywords to avoid or deprioritize
+avoid_categories:
+  - "Gaming"
+  - "Social Media"
+  - "Dating"
+  - "Entertainment"
+  - "Sports"
+  - "Food Delivery"
+  - "Travel"
+  - "Real Estate"
+
+# Partnership potential indicators
+partnership_indicators:
+  - "B2B platform"
+  - "enterprise software"
+  - "API integration"
+  - "workflow automation"
+  - "business optimization"
+  - "AI infrastructure"
+  - "data processing"
+  - "analytics platform"
